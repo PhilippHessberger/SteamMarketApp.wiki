@@ -9,7 +9,7 @@ Add a Comment on why and how the Issue was resolved.
 
 # Working on an Issue:
 1. Open a new Branch with a name somewhat resembling the Issue title.
-    * 'git checkout master' 
+    * 'git checkout main' 
     * 'git pull'
     * 'git checkout -b "feature name"'
     * 'git push --set-upstream origin "feature name"'
