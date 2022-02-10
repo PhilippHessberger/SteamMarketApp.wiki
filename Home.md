@@ -1,3 +1,3 @@
 Welcome to the SteamMarketApp wiki!
 
-Contents:
+Here you will learn how to work with this repository.
