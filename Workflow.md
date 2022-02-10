@@ -15,7 +15,7 @@ Add a Comment on why and how the Issue was resolved.
     * 'git push --set-upstream origin "feature name"'
 2. Open a Pull-Request for the Branch and Issue.
     * Only merge into main or other "bigger" branches.
-    * Add "Closes #`ISSUE NUMBER`".
+    * Add "Closes #`ISSUE NUMBER`" in first Comment.
     * Add label of the Issue it closes.
     * Add assignee.
     * Add milestone of the issue it closes.
