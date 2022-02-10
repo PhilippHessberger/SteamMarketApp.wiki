@@ -4,11 +4,8 @@
 * Add assignee
 * Add milestone
 
-# Closing Issues
-## Without Pull-Request:
+# Closing Issues without Pull-Request:
 Add a Comment on why and how the Issue was resolved.
-## With Pull-Request:
-See Wiki 
 
 # Working on an Issue:
 1. Open a new Branch with a name somewhat resembling the Issue title.
