@@ -11,8 +11,8 @@ Add a Comment on why and how the Issue was resolved.
 1. Open a new Branch with a name somewhat resembling the Issue title.
     * 'git checkout main' 
     * 'git pull'
-    * 'git checkout -b "feature name"'
-    * 'git push --set-upstream origin "feature name"'
+    * 'git checkout -b "branch name"'
+    * 'git push --set-upstream origin "branch name"'
 2. Open a Pull-Request for the Branch and Issue.
     * Only merge into main or other "bigger" branches.
     * Add "Closes #`ISSUE NUMBER`" in first Comment.
