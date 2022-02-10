@@ -9,10 +9,10 @@ Add a Comment on why and how the Issue was resolved.
 
 # Working on an Issue:
 1. Open a new Branch with a name somewhat resembling the Issue title.
-    1. 'git checkout master' 
-    2. 'git pull'
-    3. 'git checkout -b "feature name"'
-    4. 'git push --set-upstream origin "feature name"'
+    * 'git checkout master' 
+    * 'git pull'
+    * 'git checkout -b "feature name"'
+    * 'git push --set-upstream origin "feature name"'
 2. Open a Pull-Request for the Branch and Issue.
     * Only merge into main or other "bigger" branches.
     * Add "Closes #`ISSUE NUMBER`".
