@@ -23,3 +23,4 @@ Add a Comment on why and how the Issue was resolved.
     * Add a reviewer, when it needs to be reviewed and merged.
 4. Test your work, is the problem the issue mentioned solved?
 5. Ask for a Merge to the main branch.
+6. If the merge was successful, delete the used branch.
