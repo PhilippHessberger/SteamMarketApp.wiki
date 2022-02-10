@@ -19,6 +19,7 @@ Add a Comment on why and how the Issue was resolved.
     * Add label of the Issue it closes.
     * Add assignee.
     * Add milestone of the issue it closes.
+    * Add a reviewer.
 3. Do your work, commit your changes with useful Commit messages.
 4. Test your work, is the problem the issue mentioned solved?
 5. Ask for a Merge to the main branch.
